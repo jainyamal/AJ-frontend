@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+.no-data {
+  text-align: center;
+  font-size: 30px;
+  color: red;
+  margin: 128px;
+  font-family: fantasy;
+}
+body {
+  font-family: fantasy;
+}
+@media (width <=768px) {
+  .cat-navbar {
+    display: none;
+  }
+}

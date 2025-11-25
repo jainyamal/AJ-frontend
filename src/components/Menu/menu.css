@@ -1,0 +1,25 @@
+.card-account {
+  background-color: white;
+  color: rgb(232, 175, 175);
+}
+.card-account :hover {
+  background-color: white !important;
+  border: 1px solid rgb(232, 175, 175) !important;
+}
+li a {
+  text-decoration: none;
+  color: #666;
+  text-align: center;
+  font-size: 14px;
+}
+.li-menu {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #666;
+  font-size: 14px;
+  cursor: pointer;
+}
+.li svg {
+  font-size: 14px;
+}
